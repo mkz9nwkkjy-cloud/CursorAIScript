@@ -1,0 +1,2 @@
+# CursorAIScript
+Cursor AICode Script
